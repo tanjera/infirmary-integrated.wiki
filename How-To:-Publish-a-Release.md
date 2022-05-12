@@ -33,5 +33,5 @@ Steps for publishing a Release:
 	  - Update latest version #
 	  - Change link destination for all icons!
 	  - Change link destination for text "click here to download"
-	  - Update MD5 hash
+	  - Update SHA256 hash
 	- Copy Github Release into a Wordpress post on infirmary-integrated.com
