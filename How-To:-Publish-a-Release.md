@@ -14,7 +14,7 @@ Steps for publishing a Release:
 	- Continue the II Development Tools\Publishing Utility to move and sign the Windows .msi installer
 
 	- In Linux shell (e.g. Windows Subsystem for Linux)
-		- Run II Development Tools\Scripts\publishing-linux.sh (sets file permissions, re-packs as .tar.gz)
+		- Run II Development Tools\Scripts\publishing-linux.sh (sets file permissions, re-packs as .tar.gz, builds .deb)
 		- Run II Development Tools\Scripts\publishing-osx.sh (sets file permissions, re-packs as .app)
 
 	- Create a Github Release
