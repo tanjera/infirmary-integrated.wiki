@@ -2,7 +2,7 @@ Steps for publishing a Release:
 
 	- Update version # in:		
 		- II Avalonia properties: 1) XML, should populate to 2) Package tab
-		- Installer_Windows properties (and new product key)
+		- Installer_Windows properties ("ProductVersion" - and new product key!)
 
 	- Comment any testing/debugging shortcuts	
 	- Git Commit; Git Push
