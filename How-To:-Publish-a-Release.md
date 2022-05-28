@@ -2,16 +2,15 @@ Steps for publishing a Release:
 
 	- Update version # in:		
 		- II Avalonia properties: 1) XML, should populate to 2) Package tab
-		- Installer_Windows properties ("ProductVersion" - and new product key!)
+		- Package, MacOS\deb-fs\DEBIAN\control: CFBundleVersion and CFBundleShortVersionString
+
 
 	- Comment any testing/debugging shortcuts	
 	- Git Commit; Git Push
 
-	- Run II Development Tools\Scripts\publishing-windows.bat (just runs II Development Tools\Publishing Utility)
+	- Run II Development Tools\Publishing Utility (can trigger through II Development Tools\Scripts\publishing-windows.bat)
 		- Allow it to compile, package, and move all Releases for various platforms
-		- Wait at the prompt to process the Windows package!
-	- Build "Package, Windows" project as Release- compiles the .msi installer
-	- Continue the II Development Tools\Publishing Utility to move and sign the Windows .msi installer
+		- On Windows machine: package and sign Windows package (.exe installer via NSIS)
 
 	- In Linux shell (e.g. Windows Subsystem for Linux)
 		- Run II Development Tools\Scripts\publishing-linux.sh (sets file permissions, re-packs as .tar.gz, builds .deb)
@@ -20,8 +19,8 @@ Steps for publishing a Release:
 	- Create a Github Release
 		- Rename all packages to infirmary-integrated-x.y.z-platform
 		- Upload all packages, including:
-			- Windows: .zip, .msi
-			- Linux: .tar.gz
+			- Windows: .zip, .exe
+			- Linux: .deb, .tar.gz
 			- OSX: .zip (.app.zip)
 
 	- Update II Server MySQL database
