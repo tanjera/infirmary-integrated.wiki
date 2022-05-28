@@ -32,5 +32,5 @@ Steps for publishing a Release:
 	  - Update latest version #
 	  - Change link destination for all icons!
 	  - Change link destination for text "click here to download"
-	  - Update SHA256 hash
+	  - Update SHA256 hash (in PowerShell: Get-FileHash /etc/apt/sources.list | Format-List )
 	- Copy Github Release into a Wordpress post on infirmary-integrated.com
