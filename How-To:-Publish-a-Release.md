@@ -1,7 +1,7 @@
 Steps for publishing a Release:
 
 	- Update version # in:		
-		- II Avalonia properties: 1) XML, should populate to 2) Package tab
+		- II Avalonia properties: Package > General > "Package Version"
 		- Package, MacOS\deb-fs\DEBIAN\control: CFBundleVersion and CFBundleShortVersionString
 
 
