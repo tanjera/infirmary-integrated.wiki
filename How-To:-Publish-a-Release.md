@@ -2,8 +2,7 @@ Steps for publishing a Release:
 
 	- Update version # in:		
 		- II Avalonia properties: Package > General > "Package Version"
-		- Package, MacOS\deb-fs\DEBIAN\control: CFBundleVersion and CFBundleShortVersionString
-
+		- Package, MacOS\Info.plist: CFBundleVersion and CFBundleShortVersionString
 
 	- Comment any testing/debugging shortcuts	
 	- Git Commit; Git Push
