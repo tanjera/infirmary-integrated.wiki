@@ -22,7 +22,7 @@ Steps for publishing a Release:
 			- OSX: .tar.gz
 
 	- Update II Server MySQL database
-	  - Version #
+		- Version #
 
 	- Update infirmary-integrated.com's “Downloads” page
 		- Update latest version #
@@ -30,4 +30,5 @@ Steps for publishing a Release:
 		- Update SHA256 hashes (these two methods provide reliable hashes against each other)
 			- Windows (PowerShell): Get-FileHash * | Format-List
 			- Linux/Mac (Bash): sha256sum *
+
 	- Copy Github Release into a Wordpress post on infirmary-integrated.com
