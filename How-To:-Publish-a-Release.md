@@ -16,20 +16,16 @@ Steps for publishing a Release:
 		- Run II Development Tools\Scripts\publishing-osx.sh (sets file permissions, re-packs as .app)
 
 	- Create a Github Release
-		- Rename all packages to infirmary-integrated-x.y.z-platform
 		- Upload all packages, including:
 			- Windows: .zip, .exe
 			- Linux: .deb, .tar.gz
-			- OSX: .zip (.app.zip)
+			- OSX: .tar.gz
 
 	- Update II Server MySQL database
 	  - Version #
-	  - Installer URL (use Github release link)
-	  - Installer MD5 hash: https://emn178.github.io/online-tools/md5_checksum.html
 
 	- Update infirmary-integrated.com's “Downloads” page
 	  - Update latest version #
-	  - Change link destination for all icons!
-	  - Change link destination for text "click here to download"
+	  - Change link destination for all versions
 	  - Update SHA256 hash (in PowerShell: Get-FileHash * | Format-List )
 	- Copy Github Release into a Wordpress post on infirmary-integrated.com
