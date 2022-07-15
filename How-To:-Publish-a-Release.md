@@ -25,7 +25,9 @@ Steps for publishing a Release:
 	  - Version #
 
 	- Update infirmary-integrated.com's “Downloads” page
-	  - Update latest version #
-	  - Change link destination for all versions
-	  - Update SHA256 hash (in PowerShell: Get-FileHash * | Format-List )
+		- Update latest version #
+		- Change link destination for all versions
+		- Update SHA256 hashes (these two methods provide reliable hashes against each other)
+			- Windows (PowerShell): Get-FileHash * | Format-List
+			- Linux/Mac (Bash): sha256sum *
 	- Copy Github Release into a Wordpress post on infirmary-integrated.com
