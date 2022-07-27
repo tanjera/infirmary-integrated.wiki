@@ -33,7 +33,7 @@
 * `cd ~/infirmary-integrated.com/packages/apt-repo`
 * `dpkg-scanpackages --arch amd64 pool/main/ > dists/bullseye/main/binary-amd64/Packages`
 * `cat dists/bullseye/main/binary-amd64/Packages | gzip -9 > dists/bullseye/main/binary-amd64/Packages.gz`
-* `cd dists/bullseye/`
+* `cd ~/infirmary-integrated.com/packages/apt-repo/dists/bullseye/`
 * `~/scripts/apt-release.sh > ./Release`
 * `export GPG_TTY=$(tty)`
 * `cat Release | gpg -abs --clearsign > InRelease`
