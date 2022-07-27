@@ -35,4 +35,5 @@
 * `cat dists/bullseye/main/binary-amd64/Packages | gzip -9 > dists/bullseye/main/binary-amd64/Packages.gz`
 * `cd dists/bullseye/`
 * `~/scripts/apt-release.sh > ./Release`
-* `set -x GPG_TTY (tty) && cat Release | gpg -abs --clearsign > InRelease`
+* `export GPG_TTY=$(tty)`
+* `cat Release | gpg -abs --clearsign > InRelease`
