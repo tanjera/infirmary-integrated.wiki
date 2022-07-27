@@ -31,8 +31,8 @@
 * `cd ~/infirmary-integrated.com/packages/apt-repo/pool/main`
 * `wget` the new .deb file here
 * `cd ~/infirmary-integrated.com/packages/apt-repo`
-* `dpkg-scanpackages --arch amd64 pool/main/ > dists/stable/main/binary-amd64/Packages`
-* `cat dists/stable/main/binary-amd64/Packages | gzip -9 > dists/stable/main/binary-amd64/Packages.gz`
-* `cd ~/infirmary-integrated.com/packages/apt-repo/dists/stable/`
+* `dpkg-scanpackages --arch amd64 pool/main/ > dists/bullseye/main/binary-amd64/Packages`
+* `cat dists/bullseye/main/binary-amd64/Packages | gzip -9 > dists/bullseye/main/binary-amd64/Packages.gz`
+* `cd dists/bullseye/`
 * `~/scripts/apt-release.sh > ./Release`
-* `gpg -s Release`
+* `cat Release | gpg -abs --clearsign > InRelease`
