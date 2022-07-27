@@ -35,4 +35,4 @@
 * `cat dists/stable/main/binary-amd64/Packages | gzip -9 > dists/stable/main/binary-amd64/Packages.gz`
 * `cd ~/infirmary-integrated.com/packages/apt-repo/dists/stable/`
 * `~/scripts/apt-release.sh > ./Release`
-
+* `gpg -s Release`
