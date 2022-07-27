@@ -28,12 +28,4 @@
 
 ## Steps for updating repositories
 ### Apt repository (via shell access)
-* `cd ~/infirmary-integrated.com/packages/apt-repo/pool/main`
-* `wget` the new .deb file here
-* `cd ~/infirmary-integrated.com/packages/apt-repo`
-* `dpkg-scanpackages --arch amd64 pool/main/ > dists/bullseye/main/binary-amd64/Packages`
-* `cat dists/bullseye/main/binary-amd64/Packages | gzip -9 > dists/bullseye/main/binary-amd64/Packages.gz`
-* `cd ~/infirmary-integrated.com/packages/apt-repo/dists/bullseye/`
-* `~/scripts/apt-release.sh > ./Release`
-* `export GPG_TTY=$(tty)`
-* `cat Release | gpg -abs --clearsign > InRelease`
+* Run `~/scripts/apt-release.sh <github.com/address/of/debian_package.deb>`
