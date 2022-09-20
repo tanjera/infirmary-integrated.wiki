@@ -1,5 +1,5 @@
-1. Create a code-signing request (CSR): **this will be the keypair's private key in .key format**
-2. Upload the CSR, complete the ordering and validation steps.
+1. Create a code-signing request (CSR): **save this!- this will be the keypair's private key in .key format**
+2. Upload the CSR (private key), complete the ordering and validation steps.
 3. Download the issued partial certificate (called 'CollectCCC', can use FireFox, Chrome, w/e- it's just a file download) **this will be the keypair's public key; it is in .p7s format**
 4. Use the following commands to convert the .p7s file to .pem, then combine the .pem and .key into a .pfx certificate
 
