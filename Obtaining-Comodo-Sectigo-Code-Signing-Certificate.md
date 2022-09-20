@@ -3,8 +3,10 @@
 3. Download the issued partial certificate (called 'CollectCCC', can use FireFox, Chrome, w/e- it's just a file download) **this will be the keypair's public key; it is in .p7s format**
 4. Use the following commands to convert the .p7s file to .pem, then combine the .pem and .key into a .pfx certificate
 
-> openssl pkcs7 -inform der -in CollectCCC -print_certs -out CollectCCC.pem
-> openssl pkcs12 -export -out certificate.pfx -inkey code-signing-request.key -in CollectCCC.pem
+```
+openssl pkcs7 -inform der -in CollectCCC -print_certs -out CollectCCC.pem
+openssl pkcs12 -export -out certificate.pfx -inkey code-signing-request.key -in CollectCCC.pem
+```
 
 The resulting certificate.pfx is the full keypair that can be imported into Windows (for using signtool.exe) and should be saved and password protected!
 
