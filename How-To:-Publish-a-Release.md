@@ -5,12 +5,12 @@
   * Package, MacOS\Info.plist: CFBundleVersion and CFBundleShortVersionString
 * Comment any testing/debugging shortcuts	
   * Git Commit; Git Push
-* Run II Development Tools\Publishing Utility (can trigger through II Development Tools\Scripts\publishing-windows.bat)
-  * Allow it to compile, package, and move all Releases for various platforms
-  * On Windows machine: package and sign Windows package (.exe installer via NSIS)
-* In Linux shell (e.g. Windows Subsystem for Linux)
-  * Run II Development Tools\Scripts\publishing-linux.sh (sets file permissions, re-packs as .tar.gz, builds .deb)
-  * Run II Development Tools\Scripts\publishing-osx.sh (sets file permissions, re-packs as .app)
+* On Linux: Run ./II Development Tools/publish.sh
+  * Creates packages for all platforms: win.zip, linux.deb, linux.rpm, linux.tgz, mac.app
+* On Windows: Run ./II Development Tools/publish.ps1
+  * Uses previously assembled win.zip to create a win.exe installer using NSIS
+  * Signs .exe packages using signtool
+  
 * Create a Github Release
   * Upload all packages, including:
     * Windows: .zip, .exe
