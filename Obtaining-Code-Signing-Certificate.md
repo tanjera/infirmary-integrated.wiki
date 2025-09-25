@@ -1,4 +1,6 @@
 https://support.certum.eu/en/how-to-activate-and-install-a-certum-code-signing-certificate-on-a-cryptographic-card-instructions/
+- Short story: Must have the Certum Sign Service running, card open and reading in CardManager, and everything else is done *in the web browser*. The website generates the certificate, saves it to the card via the Sign Service, and nothing is done for the certificate generation in the CardManager program itself. Once the website talks to the card and generates the certificate, it then goes back to Certum for an automated validation and registration process (maybe 3 minutes?). Then the key is ready to be installed to the card, again, using the web-based tool that talks to the card via the Sign Service.
+
 
 Installing certificates from proCertum CardManager to Windows certificate manager (make sure CSP driver is used in proCertum!)
 https://www.reddit.com/r/opensource/comments/1fsb1nl/instructions_for_using_windows_signtoolexe_w/
