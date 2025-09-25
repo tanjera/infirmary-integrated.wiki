@@ -9,4 +9,4 @@ https://www.reddit.com/r/opensource/comments/1fsb1nl/instructions_for_using_wind
 
 <img width="1197" height="647" alt="image" src="https://github.com/user-attachments/assets/f8bee15e-84a2-4aee-be4a-75b738e166a3" />
 
-Note re image: "Register Certificates" button **only** appears when using the CSP driver. After registering to the Certificate Store, the icon next to "Open Source Developer" has both a certificate *and* a key indicating public and private keys are registered for signing.
+Note re image: "Register Certificates" button **only** appears when using the CSP driver (select driver in CardManager options!). After registering to the Certificate Store, the icon next to "Open Source Developer" has both a certificate *and* a key indicating public and private keys are registered for signing.
