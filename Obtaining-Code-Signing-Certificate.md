@@ -7,6 +7,6 @@ https://www.reddit.com/r/opensource/comments/1fsb1nl/instructions_for_using_wind
 - Short story: *Must* use CSP (Windows Cryptographic Service Provider) driver to access private key via Windows, then click "Register Certificates" to import private & public key into Windows Certificate store.
 - Note: downloading the .pem or .cer does *not* help because those are only the public key- the private key is needed for signing!
 
-<img width="992" height="900" alt="image" src="https://github.com/user-attachments/assets/d97c47f4-e185-4c86-b7ef-ad167f0bc315" />
+<img width="992" height="700" alt="image" src="https://github.com/user-attachments/assets/d97c47f4-e185-4c86-b7ef-ad167f0bc315" />
 
 Note re image: "Register Certificates" button **only** appears when using the CSP driver (select driver in CardManager options! May have changed with program update.... maybe Minidriver works for this now??). After registering to the Certificate Store, the icon next to "Open Source Developer" has both a certificate *and* a key indicating public and private keys are registered for signing.
