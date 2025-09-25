@@ -4,7 +4,7 @@ https://support.certum.eu/en/how-to-activate-and-install-a-certum-code-signing-c
 
 Installing certificates from proCertum CardManager to Windows certificate manager (make sure CSP driver is used in proCertum!)
 https://www.reddit.com/r/opensource/comments/1fsb1nl/instructions_for_using_windows_signtoolexe_w/
-- Short story: *Must* use CSP (Windows Cryptographic Service Provider) driver to access private key via Windows, then click "Register Certificates" to import private & public key into Windows Certificate store.
+- Short story: *Must* use CSP (Windows Cryptographic Service Provider) driver to access private key via Windows, then click "Register Certificates" to import private & public key into Windows Certificate store. (Maybe Minidriver works since program update? Maybe not? Use CSP...)
 - Note: downloading the .pem or .cer does *not* help because those are only the public key- the private key is needed for signing!
 
 <img width="992" height="800" alt="image" src="https://github.com/user-attachments/assets/d97c47f4-e185-4c86-b7ef-ad167f0bc315" />
