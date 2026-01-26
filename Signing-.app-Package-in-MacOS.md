@@ -1,8 +1,8 @@
+# Code Signing Portion
+
 1. Need a Developer ID Application certificate installed... can see valid certificates with `security find-identity -p basic -v`
 
-2. Need a password saved in the Keychain Access app... see https://stackoverflow.com/questions/64652704/how-to-notarize-an-macos-command-line-tool-created-outside-of-xcode for that
-
-3. Have an entitlements.plist created with the following:
+2. Have an entitlements.plist created with the following:
 
 ```
 <?xml version="1.0" encoding="UTF-8"?>
@@ -23,6 +23,8 @@
 ```
 
 4. **The codesign command!**: `codesign --deep --force --options=runtime --entitlements ./entitlements.plist --sign "8B6C424C2D2FFDC69DB44E816CDA71941596EDBD" --timestamp ./infirmary-integrated-2.8.0-osx-x64.tar.gz`
+
+# Notarization Portion
 
 5. Credentials should be stored using the "xcrun notarytool store-credentials "notarytool-password" --apple-id "ibi.keller@gmail.com" --team-id 5QKL3V72F3 --password <from_appleid.apple.com_stored_in_bitwarden!!>"
 
