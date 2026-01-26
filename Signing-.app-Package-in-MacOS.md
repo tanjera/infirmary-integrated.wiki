@@ -1,6 +1,26 @@
-Need a Developer ID Application certificate installed... can see valid certificates with `security find-identity -p basic -v`
+1. Need a Developer ID Application certificate installed... can see valid certificates with `security find-identity -p basic -v`
 
-Need a password saved in the Keychain Access app... see https://stackoverflow.com/questions/64652704/how-to-notarize-an-macos-command-line-tool-created-outside-of-xcode for that
+2. Need a password saved in the Keychain Access app... see https://stackoverflow.com/questions/64652704/how-to-notarize-an-macos-command-line-tool-created-outside-of-xcode for that
 
-**The codesign command!**: `codesign --deep --force --options=runtime --entitlements ./entitlements.plist --sign "8B6C424C2D2FFDC69DB44E816CDA71941596EDBD" --timestamp ./infirmary-integrated-2.8.0-osx-x64.tar.gz`
+3. Have an entitlements.plist created with the following:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>com.apple.security.cs.allow-jit</key>
+      <true/>
+    <key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+      <true/>
+    <key>com.apple.security.cs.allow-dyld-environment-variables</key>
+      <true/>
+    <key>com.apple.security.cs.disable-library-validation</key>
+      <true/>
+  </dict>
+</plist>
+
+```
+
+4. **The codesign command!**: `codesign --deep --force --options=runtime --entitlements ./entitlements.plist --sign "8B6C424C2D2FFDC69DB44E816CDA71941596EDBD" --timestamp ./infirmary-integrated-2.8.0-osx-x64.tar.gz`
 
