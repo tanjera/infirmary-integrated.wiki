@@ -27,3 +27,5 @@
 5. Credentials should be stored using the "xcrun notarytool store-credentials "notarytool-password" --apple-id "ibi.keller@gmail.com" --team-id 5QKL3V72F3 --password <from_appleid.apple.com_stored_in_bitwarden!!>"
 
 6. Convert .tar.xz to .zip file (`tar -xzvf <file>` then `zip -r infirmary-integrated-2.8.0-osx-x64.zip ./Infirmary\ Integrated.app Infirmary\ Integrated\ Scenario\ Editor.app`)
+
+7. Submit to notary service with `xcrun notarytool submit ./infirmary-integrated-2.8.0-osx-x64.zip --keychain-profile "notarytool-password" --wait`
