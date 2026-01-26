@@ -28,4 +28,4 @@
 
 6. Convert .tar.xz to .zip file (`tar -xzvf <file>` then `zip -r infirmary-integrated-2.8.0-osx-x64.zip ./Infirmary\ Integrated.app Infirmary\ Integrated\ Scenario\ Editor.app`)
 
-7. Submit to notary service with `xcrun notarytool submit ./infirmary-integrated-2.8.0-osx-x64.zip --keychain-profile "notarytool-password" --wait`
+7. Submit to notary service [using this workflow](https://developer.apple.com/documentation/security/customizing-the-notarization-workflow#Upload-your-app-to-the-notarization-service) with `xcrun notarytool submit ./infirmary-integrated-2.8.0-osx-x64.zip --keychain-profile "notarytool-password" --wait`
