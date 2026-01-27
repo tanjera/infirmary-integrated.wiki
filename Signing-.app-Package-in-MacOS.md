@@ -22,7 +22,7 @@
 
 ```
 
-4. **The codesign command!**: `codesign --deep --force --options=runtime --entitlements ./entitlements.plist --sign "8B6C424C2D2FFDC69DB44E816CDA71941596EDBD" --timestamp ./infirmary-integrated-2.8.0-osx-x64.tar.gz`
+4. **The codesign command!**: `codesign --deep --force --options=runtime --entitlements ./entitlements.plist --sign "905C6ACD8AC51DA87E79EAF47F93682CC42D56A2" --timestamp [file]`
 
 # Notarization Portion
 
