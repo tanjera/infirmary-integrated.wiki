@@ -10,3 +10,5 @@ https://www.reddit.com/r/opensource/comments/1fsb1nl/instructions_for_using_wind
 <img width="992" height="800" alt="image" src="https://github.com/user-attachments/assets/d97c47f4-e185-4c86-b7ef-ad167f0bc315" />
 
 Note re image: "Register Certificates" button **only** appears when using the CSP driver (select driver in CardManager options! May have changed with program update.... maybe Minidriver works for this now??). After registering to the Certificate Store, the icon next to "Open Source Developer" has both a certificate *and* a key indicating public and private keys are registered for signing.
+
+After installing the certificate to the Windows Certificate Store (verify it's present with the "private key" icon overlay), **make sure to switch back to Minidriver** before signing a package. Otherwise, the driver may conflict and using signtool will give an error "SignTool Error SignerSign() failed 0xc0000225" ... 
